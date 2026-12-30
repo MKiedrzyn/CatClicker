@@ -1,10 +1,12 @@
-# Przypadki testowe – CatClicker
+# CatClicker manual test cases
 
-| ID    | Tytuł testu                        | Kroki                                     | Oczekiwany rezultat                    | Status |
-| ----- | ---------------------------------- | ----------------------------------------- | -------------------------------------- | ------ |
-| TC-01 | Kliknięcie kota zwiększa licznik   | 1. Uruchom aplikację<br>2. Kliknij w kota | Licznik zwiększa się o 1               |        |
-| TC-02 | Wielokrotne kliknięcia działają    | 1. Kliknij kota 10 razy                   | Licznik pokazuje „10”                  |        |
-| TC-03 | Licznik nie resetuje się sam       | 1. Kliknij kota<br>2. Poczekaj 10s        | Licznik nie zmienia się bez kliknięcia |        |
-| TC-04 | Obrót ekranu nie resetuje licznika | 1. Kliknij kota<br>2. Obróć ekran         | Licznik pozostaje taki sam             |        |
-| TC-05 | UI jest widoczne                   | 1. Uruchom aplikację                      | Obraz kota i licznik są widoczne       |        |
-| TC-06 | Brak błędów po uruchomieniu        | 1. Uruchom aplikację                      | Brak błędów/kraszy                     |        |
+Start each count-based test with the counter at zero. Record the outcome in the Status column after execution.
+
+| ID | Scenario | Steps | Expected result | Status |
+| --- | --- | --- | --- | --- |
+| TC-01 | Single tap | Launch the app and tap the cat once. | The count increases by one. | |
+| TC-02 | Repeated taps | Tap the cat ten times. | The counter shows 10. | |
+| TC-03 | Idle state | Tap the cat and wait ten seconds. | The count stays unchanged. | |
+| TC-04 | Screen rotation | Tap the cat and rotate the device. | The count survives rotation. See [BUG-01](bug-reports.md). | |
+| TC-05 | Layout | Launch the app. | Both the cat image and the counter are visible. | |
+| TC-06 | Startup stability | Launch the app. | The app opens without errors or crashes. | |
