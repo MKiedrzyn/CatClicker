@@ -4,11 +4,11 @@
 
 ## Objective and scope
 
-Verify that each tap increments the counter once. Check the layout, repeated taps, orientation changes and responsiveness across screen sizes. The app works offline. API and security testing are outside the scope of this plan.
+Check that each tap adds one to the count. Check the layout, repeated taps, orientation changes and responsiveness across screen sizes. The app works offline. API and security testing are outside the scope of this plan.
 
 ## Approach
 
-Run manual and exploratory tests on a physical Android device or emulator using Android Studio. Use the [checklist](checklist.md) directly or track results in Google Sheets or TestRail. Repeat regression tests for subsequent releases. Automated UI coverage is planned.
+Run manual and exploratory tests on a physical Android device or emulator using Android Studio. Use the [checklist](checklist.md) directly or track results in Google Sheets or TestRail. Run the regression tests again for each release. I plan to automate the UI tests.
 
 ## Entry and exit criteria
 
@@ -17,4 +17,4 @@ Run manual and exploratory tests on a physical Android device or emulator using 
 
 ## Schedule and risks
 
-Allow one day for planning and one day for manual execution. Report defects as they occur. The single interaction limits coverage of complex user journeys. Unannounced layout changes may require updates to the test cases.
+Plan one day to prepare the tests and one day to run them. Report bugs as you find them. If the layout changes, check whether the steps still match the app.
