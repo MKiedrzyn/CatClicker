@@ -1,6 +1,6 @@
 # CatClicker for Android
 
-Tap the cat to increment a counter. This small Kotlin app gives testers a way to explore repeated input, screen rotation and state retention in Jetpack Compose.
+I built this small Android app in Kotlin with Jetpack Compose to practice manual testing. Each tap on the cat adds one to the counter. What happens if you rotate the phone after three taps?
 
 ![CatClicker-demo](https://github.com/user-attachments/assets/d434ecba-be85-4fde-b178-9ff9e64d15af)
 
@@ -13,4 +13,4 @@ Tap the cat to increment a counter. This small Kotlin app gives testers a way to
 
 ## Manual QA documentation
 
-Start with the [test plan](tests/manual/test-plan.md). Use the [checklist](tests/manual/checklist.md) for a quick pass or the [six test cases](tests/manual/test-cases.md) for a repeatable run. The bug report records an observation from a specific test environment.
+The [test plan](tests/manual/test-plan.md) explains what I checked. For a quick run, use the [checklist](tests/manual/checklist.md). The [six test cases](tests/manual/test-cases.md) include steps and expected results.
