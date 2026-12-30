@@ -1,11 +1,11 @@
-# Checklista testowa – CatClicker
+# CatClicker test checklist
 
-- [ ] Aplikacja uruchamia się poprawnie
-- [ ] UI wczytuje się bez błędów
-- [ ] Kliknięcie kota zwiększa licznik
-- [ ] Licznik działa przy wielokrotnym klikaniu
-- [ ] Brak crashy podczas użytkowania
-- [ ] Licznik nie resetuje się po obrocie ekranu
-- [ ] Aplikacja działa na różnych urządzeniach (emulator/real device)
-- [ ] Działanie aplikacji offline
-- [ ] Brak ostrzeżeń w logach
+- [ ] The app launches successfully.
+- [ ] The interface loads without errors.
+- [ ] Tapping the cat increments the counter.
+- [ ] Repeated taps increment the counter consistently.
+- [ ] The app stays open throughout the session without crashing.
+- [ ] The count survives screen rotation.
+- [ ] The app works on an emulator and a physical device.
+- [ ] The app works offline.
+- [ ] The logs contain no warnings.
