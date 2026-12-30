@@ -1,36 +1,21 @@
-# Zgłoszenie błędu – CatClicker App
+# BUG-01 · Counter resets after screen rotation
 
-## ID błędu: BUG-01
+**Priority** High  
+**Environment** Android 14, Asus Zenfone 10 emulator  
+**Related test** [TC-04](test-cases.md)
 
-### Tytuł:
+## Steps to reproduce
 
-Licznik resetuje się po obrocie ekranu
+1. Launch CatClicker in portrait mode.
+2. Tap the cat three times and confirm the counter shows 3.
+3. Rotate the device to landscape mode.
+4. Check the counter.
 
-### Środowisko:
+**Expected result** — The counter still shows 3.
 
-- Android 14
-- Emulator Asus Zenfone 10
+**Actual result** — The counter resets to 0.
 
-### Krok po kroku:
-
-1. Uruchom aplikację
-2. Kliknij kota 3 razy
-3. Obróć ekran poziomo
-4. Licznik pokazuje 0
-
-### Oczekiwany rezultat:
-
-Licznik powinien zachować wartość 3
-
-### Rzeczywisty rezultat:
-
-Licznik resetuje się do 0
-
-### Załączniki:
+## Evidence recorded
 
 - [x] Screenshot
 - [ ] Logcat
-
-### Priorytet:
-
-Wysoki
