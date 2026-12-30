@@ -48,7 +48,7 @@ class MainActivity : ComponentActivity() {
                             .padding(innerPadding)
                     ) {
                         Text(
-                            text = "Liczba kliknięć: $count",
+                            text = "Tap count: $count",
                             fontSize = 28.sp,
                             fontWeight = FontWeight.Bold,
                             modifier = Modifier
@@ -62,7 +62,7 @@ class MainActivity : ComponentActivity() {
                         ) {
                             Image(
                                 painter = painterResource(id = R.drawable.cat),
-                                contentDescription = "Zdjęcie kota",
+                                contentDescription = "Photo of a cat",
                                 modifier = Modifier
                                     .size(120.dp)
                                     .clip(CircleShape)
