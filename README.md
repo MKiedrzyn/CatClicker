@@ -1,36 +1,16 @@
-# 🐾 CatClicker – Prosta aplikacja Android
+# CatClicker for Android
 
-CatClicker to lekka aplikacja mobilna napisana w Android Studio. Jej głównym celem jest zwiększanie licznika kliknięć po dotknięciu zdjęcia kota.
+Tap the cat to increment a counter. This small Kotlin app gives testers a way to explore repeated input, screen rotation and state retention in Jetpack Compose.
 
 ![CatClicker-demo](https://github.com/user-attachments/assets/d434ecba-be85-4fde-b178-9ff9e64d15af)
 
-## 📱 Funkcje
+## Run the app
 
-* Klikanie w zdjęcie kota zwiększa licznik.
-* Obsługa orientacji pionowej i poziomej.
+1. Clone this repository with `git clone https://github.com/MKiedrzyn/CatClicker.git`.
+2. Open the project in Android Studio and let Gradle sync.
+3. Select an emulator or connected Android device and run the app.
+4. Tap the cat three times, rotate the screen and compare the result with [BUG-01](tests/manual/bug-reports.md).
 
-## 🎯 Cel projektu
+## Manual QA documentation
 
-Stworzyłem tę aplikację jako część mojego portfolio na stanowisko **testera aplikacji mobilnych**. 
-Projekt służy jako prosta baza do ćwiczeń oraz pokazanie umiejętności w pisaniu testów/bugów oraz samym testowaniu.
-
-## 📚 Dokumentacja testów
-
-- [Plan testów](tests/manual/test-plan.md)
-- [Przypadki testowe](tests/manual/test-cases.md)
-- [Checklista](tests/manual/checklist.md)
-- [Zgłoszenia błędów](tests/manual/bug-reports.md)
-
-## 🛠️ Technologie
-
-* Android Studio
-* Kotlin
-* XML (układ UI)
-
-## 🚀 Jak uruchomić?
-
-1. Sklonuj repozytorium:
-
-   ```bash
-   git clone https://github.com/MKiedrzyn/CatClicker.git
-   ```
+Start with the [test plan](tests/manual/test-plan.md). Use the [checklist](tests/manual/checklist.md) for a quick pass or the [six test cases](tests/manual/test-cases.md) for a repeatable run. The bug report records an observation from a specific test environment.
