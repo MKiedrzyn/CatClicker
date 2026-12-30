@@ -1,58 +1,20 @@
-# Plan testów – CatClicker App
+# CatClicker test plan
 
-## 1. Informacje ogólne
+**Android · v1.0 · 24 July 2025 · Michał Kiedrzyn**
 
-- **Nazwa aplikacji:** CatClicker
-- **Platforma:** Android
-- **Tester:** Michał Kiedrzyn
-- **Data:** 24.07.2025
-- **Wersja aplikacji:** v1.0
+## Objective and scope
 
-## 2. Cel testów
+Verify that each tap increments the counter once. Check the layout, repeated taps, orientation changes and responsiveness across screen sizes. The app works offline. API and security testing are outside the scope of this plan.
 
-Zweryfikowanie poprawności działania aplikacji, w tym licznika kliknięć oraz podstawowej interakcji z UI.
+## Approach
 
-## 3. Zakres testów
+Run manual and exploratory tests on a physical Android device or emulator using Android Studio. Use the [checklist](checklist.md) directly or track results in Google Sheets or TestRail. Repeat regression tests for subsequent releases. Automated UI coverage is planned.
 
-- UI/UX
-- Funkcjonalność przycisku "kliknięcia"
-- Reakcja na wielokrotne kliknięcia
-- Zachowanie po zmianie orientacji ekranu
-- Responsywność na różnych rozdzielczościach
+## Entry and exit criteria
 
-## 4. Zakres wyłączony z testów
+- Start when a build is available and installed on the test device.
+- Finish when all [test cases](test-cases.md) have passed or the outstanding defects have been accepted.
 
-- Brak komunikacji z API (offline app)
-- Brak testów bezpieczeństwa
+## Schedule and risks
 
-## 5. Typy testów
-
-- Testy manualne
-- Testy eksploracyjne
-- Testy regresyjne (jeśli będzie więcej wersji)
-- Testy UI (planowane automatyczne)
-
-## 6. Kryteria wejścia
-
-- Build aplikacji jest dostępny i zainstalowany na urządzeniu/emulatorze
-
-## 7. Kryteria wyjścia
-
-- Wszystkie testy zakończone z sukcesem lub zaakceptowanymi defektami
-
-## 8. Narzędzia
-
-- Android Studio
-- Emulator lub telefon fizyczny
-- [Opcjonalnie] Google Sheets / TestRail (do checklist)
-
-## 9. Harmonogram
-
-- Planowanie testów: 1 dzień
-- Testy manualne: 1 dzień
-- Raportowanie defektów: bieżąco
-
-## 10. Ryzyka
-
-- Brak zaawansowanego flow użytkownika (aplikacja bardzo prosta)
-- Potencjalna zmiana UI bez powiadomienia
+Allow one day for planning and one day for manual execution. Report defects as they occur. The single interaction limits coverage of complex user journeys. Unannounced layout changes may require updates to the test cases.
